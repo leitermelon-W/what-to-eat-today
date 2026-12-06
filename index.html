@@ -169,75 +169,157 @@ td.ok{color:var(--green);font-weight:700}
 .foot{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;margin-top:18px}
 #toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:30;background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;font-size:14px;max-width:90vw}
 @media(max-width:600px){.srow{grid-template-columns:minmax(0,1fr) 56px 50px 56px 36px;gap:4px}.srow input{padding:0 6px}th,td{padding:8px 4px}table{font-size:14px}}
+
+.phead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:4px 0 8px}
+.phead h2{font-family:"ZCOOL KuaiLe","Noto Sans SC",sans-serif;font-weight:400;font-size:30px;margin:0}
+.search{margin:4px 0 14px;border-radius:999px;padding:0 18px;background:var(--card)}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.rcard2{display:flex;flex-direction:column;align-items:center;gap:6px;padding:16px 10px 14px;border-radius:24px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer;text-align:center}
+.rcard2:hover{border-color:var(--green)}
+.rcard2 b{font-size:17px}
+.rcard2 .tags{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;min-height:22px}
+.tg{font-size:12px;background:var(--greenT);color:var(--green);border-radius:999px;padding:1px 9px;font-weight:700}
+.rcard2.add{border-style:dashed;color:var(--mute);justify-content:center;min-height:160px;font-size:15px}
+.rcard2.add .plus{font-size:34px;line-height:1;color:var(--green)}
+.fcard{background:var(--card);border-radius:24px;padding:14px 16px 6px;margin-bottom:12px;border:1.5px solid var(--line)}
+.ctag{display:inline-block;background:var(--band);color:#fff;font-weight:700;font-size:14px;border-radius:999px;padding:3px 14px;margin-bottom:6px}
+.frow2{display:flex;align-items:center;gap:8px;padding:8px 0;border-top:1px solid var(--line)}
+.ctag+.frow2{border-top:0}
+.fmain{flex:1 1 auto;display:flex;align-items:center;gap:12px;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;padding:0;min-width:0}
+.fmain b{display:block;font-size:17px}
+.fchar{display:inline-grid;place-items:center;border-radius:50%;background:var(--greenT);color:var(--green);font-weight:900;font-size:18px;flex:0 0 auto}
+.step{display:flex;align-items:center;background:var(--greenT);border-radius:999px;flex:0 0 auto}
+.step button{width:38px;height:38px;border:0;background:none;color:var(--ink);font-size:20px;cursor:pointer;border-radius:50%}
+.step span{min-width:44px;text-align:center;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.slist{display:grid;gap:8px}
+.srow2{display:flex;align-items:center;gap:10px;background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:10px 10px 10px 12px}
+.stx{flex:1 1 auto;min-width:0}
+.stx b{display:block;font-size:17px}
+.sbuy{font-weight:900;color:var(--tomato);white-space:nowrap}
+.okbox{margin-top:14px;background:var(--card);border-radius:18px;padding:10px 14px;border:1.5px solid var(--line)}
+.okbox summary{cursor:pointer;color:var(--mute);font-size:14px}
+.okbox .chips{margin-top:10px}
+.oki{display:inline-flex;align-items:center;gap:4px;font-size:13px;background:var(--panel);border-radius:999px;padding:2px 4px 2px 10px}
+.oki button{border:0;background:none;color:var(--mute);cursor:pointer;font-size:15px;width:24px;height:24px}
+.bigempty{text-align:center;padding:32px 12px;color:var(--mute)}
+.bigempty b{display:block;color:var(--ink);font-size:18px;margin-top:8px}
+.calbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:4px 0 10px}
+.seg{display:inline-flex;background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:3px}
+.seg button{border:0;background:none;font:inherit;font-weight:700;color:var(--mute);min-height:38px;padding:0 18px;border-radius:999px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--band);color:#fff}
+.calbar .weeknav button{border-color:var(--line);color:var(--ink);background:var(--card)}
+.calbar .weeknav .rangeb{width:auto;height:44px;border:0;border-radius:12px;background:none;color:var(--ink);font:inherit;font-size:17px;font-weight:700;padding:0 8px;white-space:nowrap}
+.calbar .weeknav .rangeb:hover{background:var(--card)}
+.mhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.mhead h3{margin:0!important}
+.mgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}
+.mw{font-size:12px;color:var(--mute);padding:4px 0}
+.mday{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;height:46px;border:0;border-radius:14px;background:var(--card);color:var(--ink);font:inherit;font-weight:700;cursor:pointer;font-variant-numeric:tabular-nums}
+.mday i{width:5px;height:5px;border-radius:50%;background:#d9822b}
+.mday.dim{color:var(--mute);opacity:.45}
+.mday.today{box-shadow:inset 0 0 0 1.5px #d9822b}
+.mday.on{background:var(--band);color:#fff}
+.mday.on i{background:#fff}
+#v-cal .stats{margin:0 0 14px;gap:6px 18px}
+#v-cal .stat{color:var(--mute)}
+#v-cal .stat b{color:var(--ink);font-size:22px}
+#v-cal .stat.buy b{color:#d9822b}
+.dstrip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.dchip2{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 0 6px;border-radius:18px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+.dchip2 small{font-size:12px;color:var(--mute)}
+.dchip2 b{font-size:19px;font-variant-numeric:tabular-nums}
+.dchip2 i{width:6px;height:6px;border-radius:50%;background:#d9822b}
+.dchip2.today{border-color:#d9822b}
+.dchip2.on{background:var(--band);border-color:var(--band);color:#fff}
+.dchip2.on small{color:rgba(255,255,255,.85)}
+.dchip2.on i{background:#fff}
+.dtitle{font-size:20px;margin:18px 2px 10px}
+.dmeals{display:grid;gap:12px}
+@media(min-width:700px){.dmeals{grid-template-columns:1fr 1fr}}
+.mcard{position:relative;display:flex;align-items:center;border-radius:24px;border:1.5px solid var(--line);background:var(--card);min-height:96px}
+.mcard.cook{background:var(--greenT);border-color:transparent}
+.mcard.out{background:var(--tomatoT);border-color:transparent}
+.mcard.left{background:repeating-linear-gradient(135deg,var(--leftT) 0 8px,var(--card) 8px 14px)}
+.mmain{flex:1 1 auto;display:flex;align-items:center;gap:14px;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;padding:14px 8px 14px 16px;min-width:0}
+.mmain b{display:block;font-size:19px;line-height:1.25}
+.mico{position:relative;flex:0 0 auto}
+.mico .badge{position:absolute;right:-4px;bottom:-4px;background:var(--card);border-radius:50%;padding:1px}
+.mcard .x{margin-right:6px}
+.mcard.empty{border-style:dashed;justify-content:center;cursor:pointer;color:var(--mute);font:inherit;font-size:16px;width:100%}
+.mcard.empty b{color:var(--green);font-size:17px}
+.navspace{height:calc(96px + env(safe-area-inset-bottom,0px))}
+.bnav{position:fixed;left:0;right:0;bottom:0;z-index:15;display:grid;grid-template-columns:repeat(4,1fr);background:var(--card);border-top:1.5px solid var(--line);border-radius:24px 24px 0 0;padding:6px max(10px,env(safe-area-inset-left,0px)) calc(6px + env(safe-area-inset-bottom,0px));box-shadow:0 -4px 16px rgba(0,0,0,.06)}
+.bnav button{display:flex;flex-direction:column;align-items:center;gap:2px;border:0;background:none;font:inherit;font-size:12px;color:var(--mute);padding:6px 0 4px;cursor:pointer;opacity:.6;position:relative}
+.bnav button[aria-current=page]{opacity:1;color:var(--green);font-weight:700}
+.bnav button[aria-current=page]::after{content:"";position:absolute;bottom:-2px;width:26px;height:3px;border-radius:2px;background:var(--band)}
+.tray{bottom:calc(66px + env(safe-area-inset-bottom,0px))!important}
+#toast{bottom:calc(110px + env(safe-area-inset-bottom,0px))!important}
+header.top{padding-bottom:18px!important}
 </style>
 
 <header class="top band"><div class="wrap">
-  <div class="hrow">
-    <div class="tgroup"><h1>这周吃啥</h1><div class="hdeco" id="hdeco" aria-hidden="true"></div></div>
-    <div class="weeknav"><button id="prev" aria-label="上一周">‹</button><span id="range"></span><button id="next" aria-label="下一周">›</button></div>
-  </div>
-  <div class="stats" id="stats"></div>
+  <div class="tgroup"><h1>这周吃啥</h1><div class="hdeco" id="hdeco" aria-hidden="true"></div></div>
 </div></header>
 
 <main class="band"><div class="wrap">
-  <nav class="tabs" role="tablist">
-    <button data-tab="week" aria-selected="true">本周</button>
-    <button data-tab="shop" aria-selected="false">买菜</button>
-    <button data-tab="rec" aria-selected="false">菜谱</button>
-  </nav>
   <p class="note" id="status">正在读取你的数据…</p>
 
-  <section id="v-week">
-    <div class="board" id="board"></div>
-    <div class="tray" id="tray">
-      <div class="trayhint" id="trayhint">按住菜拖到格子里；拖格子能换位置，拖回这里就清空。点格子也能选。</div>
-      <div class="chiprow" id="chiprow"></div>
-    </div>
-  </section>
-
-  <section id="v-shop" hidden>
-    <div class="two">
-      <div>
-        <h2>还要买</h2>
-        <p class="note">按这周排的菜算，减去家里已有的。</p>
-        <div class="scroll"><table><thead><tr><th>食材</th><th>要用</th><th>已有</th><th>还要买</th><th></th></tr></thead><tbody id="shopT"></tbody></table></div>
-        <div id="skipped"></div>
-        <div class="acts"><button class="btn" id="copy">复制购物清单</button></div>
-      </div>
-      <div>
-        <h2>家里有 / 这周买了</h2>
-        <p class="note">每样写上能做几顿，下面会对照这周排了几顿。</p>
-        <div class="srow shead"><span>食材</span><span>数量</span><span>单位</span><span>够几顿</span><span></span></div>
-        <div class="stock" id="stock"></div>
-        <form id="addStock" style="margin-top:12px">
-          <div class="srow">
-            <input id="sn" placeholder="新食材" required aria-label="食材">
-            <input id="sq" type="number" step="any" min="0" placeholder="数量" inputmode="decimal" aria-label="数量">
-            <input id="su" placeholder="单位" aria-label="单位">
-            <input id="sm" type="number" step="1" min="0" placeholder="几顿" inputmode="numeric" aria-label="够几顿">
-            <button class="btn pri" style="padding:0" aria-label="添加">＋</button>
-          </div>
-          <div class="smeta"><span class="st-mid">用途</span><select id="ss"><option value="">做菜用（按菜谱算）</option><option value="l">每顿午饭配一份</option><option value="d">每顿晚饭配一份</option></select></div>
-        </form>
-        <div class="acts"><button class="btn warn" id="clearStock">新的一周：清空库存</button></div>
-      </div>
-    </div>
-  </section>
-
   <section id="v-rec" hidden>
-    <div class="hrow" style="margin-bottom:12px"><h2 style="margin:0">我会做的菜</h2><button class="btn pri" id="newRec">＋ 新菜谱</button></div>
-    <p class="note">用量是按一个人估的，点开改成你实际的用量；“够吃几顿”决定拖进格子时要不要自动排下一顿剩菜。</p>
-    <div class="recs" id="recs"></div>
+    <div class="phead"><h2 id="recCount">我的菜谱</h2></div>
+    <input id="recQ" class="search" type="search" placeholder="搜菜名或食材，比如 土豆" aria-label="搜菜谱">
+    <div class="rgrid" id="recs"></div>
     <div class="backup">
       <h2>备份和搬家</h2>
-      <p class="note">把所有菜谱、排菜和库存复制成一段文字；在另一个地方粘贴进来就能恢复。换手机或者搬到桌面版时用。</p>
+      <p class="note">把所有菜谱、排菜和冰箱复制成一段文字；在另一个地方粘贴进来就能恢复。换手机或者搬到桌面版时用。</p>
       <div class="acts"><button class="btn" id="bkCopy">复制备份</button></div>
       <textarea id="bkText" rows="4" placeholder="把备份粘贴到这里"></textarea>
       <div class="acts"><button class="btn pri" id="bkLoad">导入备份</button></div>
     </div>
   </section>
-  <div style="height:24px"></div>
+
+  <section id="v-fridge" hidden>
+    <div class="phead"><h2 id="fridgeCount">冰箱</h2><button class="btn pri" id="addFood">＋ 加食材</button></div>
+    <p class="note">写上每样够几顿，会对照这周排了几顿。点名字能改，买菜清单里点「买了」会自动放进来。</p>
+    <div id="fridge"></div>
+    <div class="acts"><button class="btn warn" id="clearStock">新的一周：清空冰箱</button></div>
+  </section>
+
+  <section id="v-shop" hidden>
+    <div class="phead"><h2>买菜清单</h2><button class="btn pri" id="addExtra">＋ 加一样</button></div>
+    <p class="note">按这周排的菜算，减去冰箱里有的。买到了点「买了」，会自动放进冰箱。</p>
+    <div id="shopList"></div>
+    <div id="skipped"></div>
+    <div class="acts"><button class="btn" id="copy">复制购物清单</button></div>
+  </section>
+
+  <section id="v-cal">
+    <div class="calbar">
+      <div style="display:flex;gap:8px;align-items:center"><div class="seg" id="calMode"><button data-cm="day">按天</button><button data-cm="week">一周</button></div><button class="btn sm" id="goToday">今天</button></div>
+      <div class="weeknav"><button id="prev" aria-label="上一周">‹</button><button id="range" class="rangeb" aria-label="选日期跳转"></button><button id="next" aria-label="下一周">›</button></div>
+    </div>
+    <div class="stats" id="stats"></div>
+    <div id="dayView">
+      <div class="dstrip" id="dstrip"></div>
+      <h3 class="dtitle" id="dtitle"></h3>
+      <div class="dmeals" id="dmeals"></div>
+    </div>
+    <div id="weekView" hidden>
+      <div class="board" id="board"></div>
+      <div class="tray" id="tray">
+        <div class="trayhint" id="trayhint">按住菜拖到格子里；拖格子能换位置，拖回这里就清空。点格子也能选。</div>
+        <div class="chiprow" id="chiprow"></div>
+      </div>
+    </div>
+  </section>
+  <div class="navspace"></div>
 </div></main>
+
+<nav class="bnav" id="bnav" aria-label="切换页面">
+  <button data-tab="rec"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="7" width="6" height="20" rx="1.5" fill="#d9774a"/><rect x="11" y="5" width="6" height="22" rx="1.5" fill="#f2c063"/><rect x="18.5" y="8" width="5.5" height="19" rx="1.5" fill="#5E8C61" transform="rotate(-12 21 17)"/><rect x="3" y="27" width="25" height="2.4" rx="1.2" fill="#9a7b5f"/><path d="M6 11h2M13 9h2" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/></svg><span>菜谱</span></button>
+  <button data-tab="fridge"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect x="6" y="3" width="20" height="26" rx="4" fill="#fbecd9" stroke="#c98a5e" stroke-width="1.4"/><path d="M6 12h20" stroke="#c98a5e" stroke-width="1.4"/><rect x="6.7" y="3.7" width="18.6" height="7.6" rx="3.3" fill="#ee9a74"/><path d="M10 6.5v3M10 15v5" stroke="#8a5a3a" stroke-width="1.8" stroke-linecap="round"/></svg><span>冰箱</span></button>
+  <button data-tab="shop"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 6h4l3 15h15" stroke="#7f8f6f" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 9h20l-2.5 9H10z" fill="#e88f4f"/><circle cx="12" cy="25.5" r="2.4" fill="#f2b632"/><circle cx="23" cy="25.5" r="2.4" fill="#f2b632"/></svg><span>买菜</span></button>
+  <button data-tab="cal"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="22" rx="4" fill="#fffaf0" stroke="#c98a5e" stroke-width="1.4"/><path d="M4.7 10a3.3 3.3 0 0 1 3.3-3.3h16a3.3 3.3 0 0 1 3.3 3.3v2H4.7z" fill="#ee9a74"/><path d="M10 4v5M22 4v5" stroke="#8a5a3a" stroke-width="2" stroke-linecap="round"/><path d="M15 21l2.5 2.5L22 18" stroke="#5E8C61" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="17" r="1" fill="#c9b49a"/><circle cx="13" cy="17" r="1" fill="#c9b49a"/><circle cx="9" cy="22" r="1" fill="#c9b49a"/></svg><span>日历</span></button>
+</nav>
 
 <div id="sheet" hidden><div class="scrim" data-close></div><div class="panel" id="panel"></div></div>
 <div id="toast" hidden></div>
@@ -299,6 +381,7 @@ const outIcon=t=>/麦当劳|汉堡|肯德基|kfc|麦/i.test(t||'')?'burger':/面
 const svg=(k,z,c='')=>`<svg class="ico ${c}" width="${z}" height="${z}" viewBox="0 0 48 48" aria-hidden="true">${I[k]||I.rice}</svg>`;
 let popKeys=new Set();
 const pic=(r,z,c='')=>r?.img?`<img class="ico photo ${c}" src="/_blob/${esc(encodeURIComponent(r.img))}" width="${z}" height="${z}" alt="" draggable="false">`:r?.imgData?`<img class="ico photo ${c}" src="${esc(r.imgData)}" width="${z}" height="${z}" alt="" draggable="false">`:svg(iconOf(r),z,c);
+const NAVFRIDGE='<svg width="90" height="90" viewBox="0 0 32 32" aria-hidden="true"><rect x="6" y="3" width="20" height="26" rx="4" fill="#fbecd9" stroke="#c98a5e" stroke-width="1.4"/><path d="M6 12h20" stroke="#c98a5e" stroke-width="1.4"/><rect x="6.7" y="3.7" width="18.6" height="7.6" rx="3.3" fill="#ee9a74"/><path d="M10 6.5v3M10 15v5" stroke="#8a5a3a" stroke-width="1.8" stroke-linecap="round"/></svg>',NAVSHOP='<svg width="90" height="90" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 6h4l3 15h15" stroke="#7f8f6f" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 9h20l-2.5 9H10z" fill="#e88f4f"/><circle cx="12" cy="25.5" r="2.4" fill="#f2b632"/><circle cx="23" cy="25.5" r="2.4" fill="#f2b632"/></svg>';
 const assetsP=(async()=>{try{return window.claude?.use?await window.claude.use('assets'):null}catch(e){return null}})();
 const shrink=(f,mx=640)=>new Promise((ok,no)=>{const u=URL.createObjectURL(f),im=new Image();im.onload=()=>{const k=Math.min(1,mx/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);c.toBlob(b=>b?ok(b):no(new Error('blob')),'image/jpeg',.85)};im.onerror=()=>{URL.revokeObjectURL(u);no(new Error('decode'))};im.src=u});
 
@@ -307,7 +390,7 @@ const UNLOCK='<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"
 
 let S={v:1,recipes:[],stock:[],plan:{},skip:[]};
 let weekStart=(()=>{let d=new Date();d.setHours(0,0,0,0);if(d.getDay()===0)d=addD(d,1);return addD(d,-((d.getDay()+6)%7))})();
-let tab='week',undoState=null,ref=null,saveT=null,dirty=false,writing=Promise.resolve();
+let tab=(()=>{try{return localStorage.getItem('meal-tab')||'cal'}catch(e){return 'cal'}})(),calMode='day',selDay=null,undoState=null,ref=null,saveT=null,dirty=false,writing=Promise.resolve();
 const LS='meal-roll-state';
 
 const days=()=>[...Array(7)].map((_,i)=>ds(addD(weekStart,i)));
@@ -316,7 +399,7 @@ const rec=id=>S.recipes.find(r=>r.id===id);
 const get=(d,m)=>S.plan[d]?.[m]||null;
 const put=(d,m,v)=>{S.plan[d]=S.plan[d]||{};S.plan[d][m]=v;};
 const key=(n,u)=>String(n).trim()+'|'+String(u||'').trim();
-function norm(x){x=JSON.parse(JSON.stringify(x||{}));return{v:1,recipes:Array.isArray(x.recipes)?x.recipes:[],stock:Array.isArray(x.stock)?x.stock:[],plan:x.plan&&typeof x.plan==='object'?x.plan:{},skip:Array.isArray(x.skip)?x.skip:[]}}
+function norm(x){x=JSON.parse(JSON.stringify(x||{}));return{v:1,recipes:Array.isArray(x.recipes)?x.recipes:[],stock:Array.isArray(x.stock)?x.stock:[],plan:x.plan&&typeof x.plan==='object'?x.plan:{},skip:Array.isArray(x.skip)?x.skip:[],extra:Array.isArray(x.extra)?x.extra:[]}}
 
 function stockMap(){const arr=[];S.stock.forEach(s=>{const n=String(s.n||'').trim();if(!n)return;let o=arr.find(x=>x.n===n);if(!o)arr.push(o={n,u:s.u||'',q:0});o.q+=+s.q||0});
   return{get:k=>{const n=String(k).split('|')[0];return arr.find(x=>x.n===n)||arr.find(x=>sameIng(x.n,n))}}}
@@ -344,13 +427,58 @@ async function boot(){
 /* ---------- render ---------- */
 function render(){
   const ds0=days(),a=parse(ds0[0]),b=parse(ds0[6]);
-  $('#range').textContent=`${a.getMonth()+1}/${a.getDate()} – ${b.getMonth()+1}/${b.getDate()}`;
+  if(!['rec','fridge','shop','cal'].includes(tab))tab='cal';
+  $('#range').textContent=`${a.getMonth()+1}/${a.getDate()} – ${b.getMonth()+1}/${b.getDate()} ▾`;
   let c={cook:0,left:0,out:0,empty:0};ds0.forEach(d=>['l','d'].forEach(m=>{const s=get(d,m);c[s?s.k:'empty']++}));
-  const buy=shopRows().filter(r=>r.buy>0).length;
+  const buy=shopRows().filter(r=>r.buy>0).length+(S.extra||[]).length;
   $('#stats').innerHTML=`<span class="stat"><b>${c.cook}</b>次做饭</span><span class="stat"><b>${c.left}</b>顿剩菜</span><span class="stat"><b>${c.out}</b>顿外食</span><span class="stat"><b>${c.empty}</b>顿空着</span><span class="stat buy"><b>${buy}</b>样要买</span>`;
-  document.querySelectorAll('.tabs button').forEach(t=>t.setAttribute('aria-selected',t.dataset.tab===tab));
-  $('#v-week').hidden=tab!=='week';$('#v-shop').hidden=tab!=='shop';$('#v-rec').hidden=tab!=='rec';
-  renderWeek();renderTray();renderShop();renderRecs();
+  document.querySelectorAll('#bnav button').forEach(t=>{if(t.dataset.tab===tab)t.setAttribute('aria-current','page');else t.removeAttribute('aria-current')});
+  ['rec','fridge','shop','cal'].forEach(k=>$('#v-'+k).hidden=tab!==k);
+  document.querySelectorAll('#calMode button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.cm===calMode));
+  $('#dayView').hidden=calMode!=='day';$('#weekView').hidden=calMode!=='week';
+  renderWeek();renderDay();renderTray();renderShop();renderFridge();renderRecs();
+}
+function slotHTML(d,m){
+  const s=get(d,m);
+  if(!s)return `<button class="mcard empty" data-d="${d}" data-m="${m}" data-act="pick"><span>${ML[m]} · <b>＋ 选菜</b></span></button>`;
+  const k=s.k,r=s.r?rec(s.r):null;
+  const name=k==='out'?(s.t||'外食'):(r?dn(r,s):'已删除的菜');
+  const sub=k==='cook'?((r?.meals||1)>1?`现做 · 够${r.meals}顿`:'现做'):k==='left'?'吃剩的':'外面吃';
+  const tx=xs(s.x)[0];const ico=k==='out'?svg(outIcon(s.t),56):(r?pic(r,56):svg('rice',56));
+  const sides=S.stock.filter(x=>x.side===m).map(x=>'＋'+x.n).join(' ');
+  return `<div class="mcard ${k}" data-d="${d}" data-m="${m}"><button class="mmain" data-act="pick"><span class="mico">${ico}${tx?svg(kw(tx)||'rice',22,'badge'):''}</span><span><span class="sub">${ML[m]}</span><b>${esc(name)}</b><span class="sub">${sub}${sides?' · '+esc(sides):''}</span></span></button><button class="x" data-act="clear" aria-label="清空这顿">×</button></div>`;
+}
+function renderDay(){
+  const ds0=days(),t=today();if(!selDay||!ds0.includes(selDay))selDay=ds0.includes(t)?t:ds0[0];
+  $('#dstrip').innerHTML=ds0.map(d=>{const dt=parse(d),has=get(d,'l')||get(d,'d');return `<button class="dchip2${d===selDay?' on':''}${d===t?' today':''}" data-day="${d}"><small>${WD[dt.getDay()].slice(1)}</small><b>${dt.getDate()}</b><i${has?'':' style="visibility:hidden"'}></i></button>`}).join('');
+  const dt=parse(selDay);$('#dtitle').textContent=`${dt.getMonth()+1}月${dt.getDate()}日 ${WD[dt.getDay()]}${selDay===t?' · 今天':''}`;
+  $('#dmeals').innerHTML=slotHTML(selDay,'l')+slotHTML(selDay,'d');
+}
+const CATS=[['蔬菜',['cauli','potato','carrot','tomato','greens','corn','mushroom','pepper']],['肉类海鲜',['drumstick','wing','skewer','meat','fish','shrimp']],['蛋和豆制品',['egg','tofu','tofuegg']],['主食',['rice','noodle','dumpling','friedrice','ramen']],['水果',['banana']]];
+const catOf=n=>{const k=kw(n);for(const[c,ks]of CATS)if(ks.includes(k))return c;return '其他'};
+const foodIcon=(n,z)=>{const k=kw(n);return k?svg(k,z):`<span class="fchar" style="width:${z}px;height:${z}px">${esc(String(n||'?').trim().slice(0,1))}</span>`};
+function renderFridge(){
+  $('#fridgeCount').textContent=`冰箱里有 ${S.stock.length} 样`;
+  if(!S.stock.length){$('#fridge').innerHTML=`<div class="bigempty">${NAVFRIDGE}<b>冰箱还是空的</b>买完菜点「＋ 加食材」，或者在买菜清单里点「买了」</div>`;return}
+  const order=['蔬菜','肉类海鲜','蛋和豆制品','主食','水果','其他'];
+  $('#fridge').innerHTML=order.map(c=>{const items=S.stock.filter(x=>catOf(x.n)===c);if(!items.length)return'';
+    return `<div class="fcard"><span class="ctag">${c}</span>${items.map(x=>{const u=used(x),m=x.m;let st;
+      if(x.side)st=`每顿${x.side==='l'?'午饭':'晚饭'}配一份 · 排了 ${u} 顿`;
+      else if(m==null||m==='')st=`这周排了 ${u} 顿`;else if(u>m)st=`<span class="st-bad">够 ${m} 顿，排了 ${u} 顿，不够</span>`;else st=`<span class="st-ok">够 ${m} 顿，排了 ${u} 顿</span>`;
+      const dd=x.d?`${+x.d.slice(5,7)}/${+x.d.slice(8,10)} 买 · `:'';
+      return `<div class="frow2" data-id="${esc(x.id)}"><button class="fmain" data-act="edit">${foodIcon(x.n,40)}<span><b>${esc(x.n)}</b><span class="sub">${dd}${st}</span></span></button><div class="step"><button data-act="dec" aria-label="减少">−</button><span>${fmt(x.q)}${esc(x.u||'')}</span><button data-act="inc" aria-label="增加">＋</button></div></div>`}).join('')}</div>`}).join('');
+}
+function renderShop(){
+  const rows=shopRows(),need=[],ok=[];rows.forEach((o,i)=>(o.buy>0?need:ok).push([o,i]));const ex=S.extra||[];
+  $('#skipped').innerHTML=(S.skip||[]).length?`<div class="skipbox"><span class="for">不买的（点一下恢复）：</span>${S.skip.map(n=>`<button class="chip unsk" data-unskip="${esc(n)}">${esc(n)} ↺</button>`).join('')}</div>`:'';
+  if(!need.length&&!ex.length&&!ok.length){$('#shopList').innerHTML=`<div class="bigempty">${NAVSHOP}<b>清单还是空的</b>在日历里排好菜，这里会自动算出要买什么</div>`;return}
+  $('#shopList').innerHTML=(need.length||ex.length?`<div class="slist">${need.map(([o,i])=>`<div class="srow2">${foodIcon(o.n,40)}<span class="stx"><b>${esc(o.n)}</b><span class="sub">${esc([...o.dishes].join('、'))}${o.have?` · 冰箱有 ${fmt(o.have)}${esc(o.u)}`:''}</span></span><span class="sbuy">${fmt(o.buy)}${esc(o.u)}</span><button class="btn sm" data-bought="${i}">买了</button><button class="x" data-skip="${esc(o.n)}" aria-label="不买，从清单删掉" title="不买，从清单删掉">×</button></div>`).join('')}${ex.map(x=>`<div class="srow2">${foodIcon(x.n,40)}<span class="stx"><b>${esc(x.n)}</b><span class="sub">自己加的</span></span><span class="sbuy">${x.q?fmt(x.q)+esc(x.u||''):''}</span><button class="btn sm" data-xbought="${esc(x.id)}">买了</button><button class="x" data-xdel="${esc(x.id)}" aria-label="删掉">×</button></div>`).join('')}</div>`:`<div class="bigempty">${NAVSHOP}<b>都够了，不用买</b></div>`)
+   +(ok.length?`<details class="okbox"><summary>冰箱里够用的 ${ok.length} 样</summary><div class="chips">${ok.map(([o])=>`<span class="oki">${esc(o.n)}<button data-skip="${esc(o.n)}" aria-label="从清单删掉">×</button></span>`).join('')}</div></details>`:'');
+}
+function renderRecs(){
+  const q=($('#recQ').value||'').trim();$('#recCount').textContent=`我的菜谱（${S.recipes.length}）`;
+  const list=S.recipes.filter(r=>!q||r.name.includes(q)||[...(r.ings||[]),...(r.opts||[])].some(g=>String(g.n||'').includes(q)));
+  $('#recs').innerHTML=list.map(r=>`<button class="rcard2" data-rid="${esc(r.id)}">${pic(r,76)}<b>${esc(r.name)}</b><span class="tags">${(r.meals||1)>1?`<span class="tg">够${r.meals}顿</span>`:''}${(r.flavs||[]).length?'<span class="tg">有口味</span>':''}${(r.opts||[]).length?'<span class="tg">有搭配</span>':''}</span></button>`).join('')+(q?'':`<button class="rcard2 add" data-new><span class="plus">＋</span><b>新菜谱</b></button>`)+(q&&!list.length?'<div class="bigempty"><b>没找到</b>换个词试试</div>':'');
 }
 function cell(d,m){
   const s=get(d,m),k=s?s.k:'empty',r=s?.r?rec(s.r):null;
@@ -363,20 +491,6 @@ function renderWeek(){
   const t=today();
   $('#board').innerHTML=days().map(d=>{const dt=parse(d);return `<div class="day${d<t?' past':''}${d===t?' today':''}"><div class="dlab"><b>${WD[dt.getDay()]}</b><span>${dt.getMonth()+1}/${dt.getDate()}</span></div>${cell(d,'l')}${cell(d,'d')}</div>`}).join('');
   popKeys.clear();
-}
-function renderShop(){
-  const rows=shopRows();
-  $('#skipped').innerHTML=(S.skip||[]).length?`<div class="skipbox"><span class="for">不买的（点一下恢复）：</span>${S.skip.map(n=>`<button class="chip unsk" data-unskip="${esc(n)}">${esc(n)} ↺</button>`).join('')}</div>`:'';
-  $('#shopT').innerHTML=rows.length?rows.map((o,i)=>`<tr><td><b>${esc(o.n)}</b><div class="for">${esc([...o.dishes].join('、'))}</div></td><td class="n">${fmt(o.q)} ${esc(o.u)}</td><td class="n">${o.have?fmt(o.have)+' '+esc(o.u):'—'}</td>${o.buy>0?`<td class="n buy">${fmt(o.buy)} ${esc(o.u)}</td><td class="acts2"><button class="btn sm" data-bought="${i}">买了</button><button class="x" data-skip="${esc(o.n)}" aria-label="不买，从清单删掉" title="不买，从清单删掉">×</button></td>`:`<td class="ok">够了</td><td class="acts2"><button class="x" data-skip="${esc(o.n)}" aria-label="不买，从清单删掉" title="不买，从清单删掉">×</button></td>`}</tr>`).join(''):`<tr><td colspan="5"><div class="empty-msg">这周还没排要做的菜</div></td></tr>`;
-  $('#stock').innerHTML=S.stock.length?S.stock.map(s=>{const u=used(s),m=s.m;let st;
-    if(m==null||m==='')st=`<span class="st-mid">这周排了 ${u} 顿</span>`;
-    else if(u>m)st=`<span class="st-bad">排了 ${u} 顿，不够，差 ${u-m} 顿</span>`;
-    else if(u<m)st=`<span class="st-ok">排了 ${u} 顿，还能多排 ${m-u} 顿</span>`;
-    else st=`<span class="st-ok">排了 ${u} 顿，刚好</span>`;
-    return `<div class="sitem" data-id="${esc(s.id)}"><div class="srow"><input data-f="n" value="${esc(s.n)}" aria-label="食材"><input data-f="q" type="number" step="any" min="0" inputmode="decimal" value="${esc(fmt(s.q))}" aria-label="数量"><input data-f="u" value="${esc(s.u||'')}" aria-label="单位"><input data-f="m" type="number" step="1" min="0" inputmode="numeric" placeholder="—" value="${m==null?'':esc(m)}" aria-label="够几顿"><button class="x" data-del="${esc(s.id)}" aria-label="删除">×</button></div><div class="smeta">${st}<select data-f="side" aria-label="用途"><option value=""${!s.side?' selected':''}>做菜用</option><option value="l"${s.side==='l'?' selected':''}>每顿午饭配一份</option><option value="d"${s.side==='d'?' selected':''}>每顿晚饭配一份</option></select></div></div>`}).join(''):'<div class="empty-msg">还没记录，买完菜在下面添上</div>';
-}
-function renderRecs(){
-  $('#recs').innerHTML=S.recipes.length?S.recipes.map(r=>`<button class="rcard" data-rid="${esc(r.id)}"><div class="rhead">${pic(r,56)}<div><b>${esc(r.name)}</b><span class="tag">${(r.meals||1)>1?`做一次够吃 ${r.meals} 顿`:'一顿吃完'}</span></div></div><div class="chips">${(r.ings||[]).map(g=>`<span class="chip">${esc(g.n)} ${fmt(g.q)}${esc(g.u||'')}</span>`).join('')}</div>${(r.flavs||[]).length?`<div class="for" style="margin-top:8px">口味：${r.flavs.map(esc).join(' / ')}</div>`:''}${(r.opts||[]).length?`<div class="for" style="margin-top:4px">${r.multi?'搭配可多选':'搭配任选一样'}：${r.opts.map(o=>esc(o.n)).join(' / ')} / ${esc(r.ings?.[0]?.n?'只'+r.ings[0].n:'不加')}</div>`:''}</button>`).join(''):'<div class="empty-msg">还没有菜谱，点「新菜谱」加一道</div>';
 }
 
 /* ---------- drag ---------- */
@@ -461,6 +575,36 @@ function optStep(d,m,r,lock){
       if(!multi){sel=x?[x]:[];if(!needDone)return commit();return draw()}
       if(!x)sel=[];else sel=sel.includes(x)?sel.filter(v=>v!==x):sel.concat(x);draw()}};
 }
+function jumpTo(k){const d=parse(k);weekStart=addD(d,-((d.getDay()+6)%7));selDay=k;closeSheet();render()}
+function monthSheet(y,mo){
+  const first=new Date(y,mo,1),off=(first.getDay()+6)%7,start=addD(first,-off),n=Math.ceil((off+new Date(y,mo+1,0).getDate())/7)*7,t=today();
+  let cells='';for(let i=0;i<n;i++){const d=addD(start,i),k=ds(d),p=S.plan[k],has=p&&(p.l||p.d);cells+=`<button class="mday${d.getMonth()===mo?'':' dim'}${k===t?' today':''}${k===selDay?' on':''}" data-jd="${k}">${d.getDate()}<i${has?'':' style="visibility:hidden"'}></i></button>`}
+  openSheet(`<div class="mhead"><button class="btn sm" data-mm="-1" aria-label="上个月">‹</button><h3>${y}年${mo+1}月</h3><button class="btn sm" data-mm="1" aria-label="下个月">›</button></div>
+  <div class="mgrid">${['一','二','三','四','五','六','日'].map(w=>`<span class="mw">${w}</span>`).join('')}${cells}</div>
+  <div class="foot"><button class="btn" data-today>回到今天</button><button class="btn" data-close>关闭</button></div>`);
+  $('#panel').onclick=e=>{const b=e.target.closest('button');if(!b)return;if('close' in b.dataset)return closeSheet();if('today' in b.dataset)return jumpTo(today());
+    if(b.dataset.mm){const m2=new Date(y,mo+(+b.dataset.mm),1);return monthSheet(m2.getFullYear(),m2.getMonth())}if(b.dataset.jd)jumpTo(b.dataset.jd)};
+}
+function foodSheet(id){
+  const x=id?S.stock.find(v=>v.id===id):{n:'',q:'',u:'',m:null};let sure=false;
+  openSheet(`<h3>${id?'改食材':'加食材'}</h3>
+  <span class="lbl">食材</span><input id="fn" value="${esc(x.n)}" placeholder="比如 西兰花">
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px"><div><span class="lbl">数量</span><input id="fq" type="number" step="any" min="0" inputmode="decimal" value="${x.q===''?'':esc(fmt(x.q))}"></div><div><span class="lbl">单位</span><input id="fu" value="${esc(x.u||'')}" placeholder="个"></div><div><span class="lbl">够几顿</span><input id="fm" type="number" step="1" min="0" inputmode="numeric" value="${x.m==null?'':esc(x.m)}" placeholder="—"></div></div>
+  <span class="lbl">用途</span><select id="fs"><option value="">做菜用（按菜谱算）</option><option value="l"${x.side==='l'?' selected':''}>每顿午饭配一份</option><option value="d"${x.side==='d'?' selected':''}>每顿晚饭配一份</option></select>
+  <div class="foot">${id?'<button class="btn warn" data-del>删除</button>':'<span></span>'}<span style="display:flex;gap:8px"><button class="btn" data-close>取消</button><button class="btn pri" data-save>保存</button></span></div>`);
+  $('#panel').onclick=e=>{const b=e.target.closest('button');if(!b)return;if('close' in b.dataset)return closeSheet();
+    if('del' in b.dataset){if(!sure){sure=true;b.textContent='再点一次确认';return}S.stock=S.stock.filter(v=>v.id!==id);closeSheet();save();return}
+    if('save' in b.dataset){const n=$('#fn').value.trim();if(!n){$('#fn').focus();return}const mv=$('#fm').value.trim();
+      const o={id:id||uid(),n,q:+$('#fq').value||0,u:$('#fu').value.trim(),m:mv===''?null:Math.max(0,Math.round(+mv)||0),d:x.d||today()};if($('#fs').value)o.side=$('#fs').value;
+      if(id)S.stock=S.stock.map(v=>v.id===id?o:v);else S.stock.push(o);closeSheet();save()}};
+}
+function extraSheet(){
+  openSheet(`<h3>加到买菜清单</h3><span class="lbl">要买什么</span><input id="en" placeholder="比如 牛奶">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><div><span class="lbl">数量（可不填）</span><input id="eq" type="number" step="any" min="0" inputmode="decimal"></div><div><span class="lbl">单位</span><input id="eu" placeholder="盒"></div></div>
+  <div class="foot"><span></span><span style="display:flex;gap:8px"><button class="btn" data-close>取消</button><button class="btn pri" data-save>加上</button></span></div>`);
+  $('#panel').onclick=e=>{const b=e.target.closest('button');if(!b)return;if('close' in b.dataset)return closeSheet();
+    if('save' in b.dataset){const n=$('#en').value.trim();if(!n){$('#en').focus();return}S.extra=(S.extra||[]).concat({id:uid(),n,q:+$('#eq').value||0,u:$('#eu').value.trim()});closeSheet();save()}};
+}
 function frow(n){return `<div class="frow"><input data-fv placeholder="口味" value="${esc(n)}"><button class="x" data-rmf aria-label="删除这个口味">×</button></div>`}
 function irow(g={}){return `<div class="irow"><input data-i="n" placeholder="食材" value="${esc(g.n||'')}"><input data-i="q" type="number" step="any" min="0" inputmode="decimal" placeholder="数量" value="${g.q!=null?esc(fmt(g.q)):''}"><input data-i="u" placeholder="单位" value="${esc(g.u||'')}"><button class="x" data-rmi aria-label="删除这行">×</button></div>`}
 function recSheet(id){
@@ -501,25 +645,30 @@ function recSheet(id){
 
 /* ---------- events ---------- */
 let tt;function toast(m){const t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,2600)}
-$('.tabs').onclick=e=>{const b=e.target.closest('button');if(b){tab=b.dataset.tab;render()}};
+$('#bnav').onclick=e=>{const b=e.target.closest('button');if(!b)return;tab=b.dataset.tab;try{localStorage.setItem('meal-tab',tab)}catch(err){}render();scrollTo(0,0)};
+$('#goToday').onclick=()=>jumpTo(today());
+$('#range').onclick=()=>{const d=parse(selDay||days()[0]);monthSheet(d.getFullYear(),d.getMonth())};
+$('#calMode').onclick=e=>{const b=e.target.closest('button');if(b){calMode=b.dataset.cm;render()}};
+$('#dstrip').onclick=e=>{const b=e.target.closest('[data-day]');if(b){selDay=b.dataset.day;render()}};
+$('#dmeals').onclick=e=>{const b=e.target.closest('[data-act]');if(!b)return;const c=b.closest('[data-d]'),d=c.dataset.d,m=c.dataset.m;if(b.dataset.act==='clear'){put(d,m,null);save()}else pickSheet(d,m)};
+$('#recQ').oninput=()=>renderRecs();
+$('#fridge').onclick=e=>{const b=e.target.closest('[data-act]');if(!b)return;const id=b.closest('[data-id]').dataset.id,x=S.stock.find(v=>v.id===id);if(!x)return;
+  if(b.dataset.act==='edit')return foodSheet(id);const st=(+x.q||0)>=1||b.dataset.act==='inc'&&!(+x.q)?1:.5;x.q=Math.max(0,Math.round(((+x.q||0)+(b.dataset.act==='inc'?st:-st))*100)/100);save()};
+$('#addFood').onclick=()=>foodSheet(null);
+$('#addExtra').onclick=()=>extraSheet();
 $('#prev').onclick=()=>{weekStart=addD(weekStart,-7);render()};
 $('#next').onclick=()=>{weekStart=addD(weekStart,7);render()};
 $('#board').onclick=e=>{const b=e.target.closest('button');if(!b)return;const sl=b.closest('.slot'),d=sl.dataset.d,m=sl.dataset.m;
   if(justDragged)return;pickSheet(d,m)};
 $('#sheet').addEventListener('click',e=>{if(e.target.classList.contains('scrim'))closeSheet()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#sheet').hidden)closeSheet()});
-$('#newRec').onclick=()=>recSheet(null);
-$('#recs').onclick=e=>{const b=e.target.closest('[data-rid]');if(b)recSheet(b.dataset.rid)};
+$('#recs').onclick=e=>{const n=e.target.closest('[data-new]');if(n)return recSheet(null);const b=e.target.closest('[data-rid]');if(b)recSheet(b.dataset.rid)};
 $('#skipped').onclick=e=>{const b=e.target.closest('[data-unskip]');if(!b)return;S.skip=(S.skip||[]).filter(n=>n!==b.dataset.unskip);save()};
-$('#shopT').onclick=e=>{const sk=e.target.closest('[data-skip]');if(sk){S.skip=(S.skip||[]).concat(sk.dataset.skip);save();toast('已从清单删掉，下面可以恢复');return}const b=e.target.closest('[data-bought]');if(!b)return;const o=shopRows()[+b.dataset.bought];if(!o)return;
-  const ex=S.stock.find(s=>String(s.n).trim()===o.n)||S.stock.find(s=>sameIng(s.n,o.n));if(ex)ex.q=(+ex.q||0)+o.buy;else S.stock.push({id:uid(),n:o.n,q:o.buy,u:o.u});save()};
-$('#stock').addEventListener('change',e=>{const row=e.target.closest('.sitem');if(!row)return;const s=S.stock.find(x=>x.id===row.dataset.id);if(!s)return;const f=e.target.dataset.f,v=e.target.value.trim();
-  if(f==='q')s.q=+v||0;else if(f==='m')s.m=v===''?null:Math.max(0,Math.round(+v)||0);else if(f==='side'){if(v)s.side=v;else delete s.side}else s[f]=v;save()});
-$('#stock').onclick=e=>{const b=e.target.closest('[data-del]');if(b){S.stock=S.stock.filter(x=>x.id!==b.dataset.del);save()}};
-$('#addStock').onsubmit=e=>{e.preventDefault();const n=$('#sn').value.trim();if(!n)return;const mv=$('#sm').value.trim(),item={id:uid(),n,q:+$('#sq').value||0,u:$('#su').value.trim(),m:mv===''?null:Math.max(0,Math.round(+mv)||0)};if($('#ss').value)item.side=$('#ss').value;S.stock.push(item);$('#sn').value=$('#sq').value=$('#su').value=$('#sm').value='';$('#ss').value='';save();$('#sn').focus()};
-let sureClear=false;$('#clearStock').onclick=e=>{if(!sureClear){sureClear=true;e.target.textContent='再点一次确认清空';setTimeout(()=>{sureClear=false;e.target.textContent='新的一周：清空库存'},3000);return}S.stock=[];sureClear=false;e.target.textContent='新的一周：清空库存';save()};
-$('#copy').onclick=async()=>{const rows=shopRows().filter(r=>r.buy>0);if(!rows.length){toast('都够了，不用买');return}
-  const txt=rows.map(r=>`${r.n} ${fmt(r.buy)}${r.u}`).join('\n');try{await navigator.clipboard.writeText(txt);toast('已复制 '+rows.length+' 样')}catch(err){toast('复制不了，直接截图这张表吧')}};
+$('#shopList').onclick=e=>{const xb=e.target.closest('[data-xbought]');if(xb){const x=(S.extra||[]).find(v=>v.id===xb.dataset.xbought);if(x){const ex=S.stock.find(s=>String(s.n).trim()===x.n);if(ex)ex.q=(+ex.q||0)+(+x.q||0);else S.stock.push({id:uid(),n:x.n,q:+x.q||0,u:x.u||'',d:today()});S.extra=S.extra.filter(v=>v!==x);save();toast('放进冰箱了')}return}const xd=e.target.closest('[data-xdel]');if(xd){S.extra=(S.extra||[]).filter(v=>v.id!==xd.dataset.xdel);save();return}const sk=e.target.closest('[data-skip]');if(sk){S.skip=(S.skip||[]).concat(sk.dataset.skip);save();toast('已从清单删掉，下面可以恢复');return}const b=e.target.closest('[data-bought]');if(!b)return;const o=shopRows()[+b.dataset.bought];if(!o)return;
+  const ex=S.stock.find(s=>String(s.n).trim()===o.n)||S.stock.find(s=>sameIng(s.n,o.n));if(ex)ex.q=(+ex.q||0)+o.buy;else S.stock.push({id:uid(),n:o.n,q:o.buy,u:o.u,d:today()});save();toast('放进冰箱了')};
+let sureClear=false;$('#clearStock').onclick=e=>{if(!sureClear){sureClear=true;e.target.textContent='再点一次确认清空';setTimeout(()=>{sureClear=false;e.target.textContent='新的一周：清空冰箱'},3000);return}S.stock=[];sureClear=false;e.target.textContent='新的一周：清空冰箱';save()};
+$('#copy').onclick=async()=>{const rows=shopRows().filter(r=>r.buy>0);if(!rows.length&&!(S.extra||[]).length){toast('都够了，不用买');return}
+  const txt=rows.map(r=>`${r.n} ${fmt(r.buy)}${r.u}`).concat((S.extra||[]).map(x=>`${x.n} ${x.q?fmt(x.q)+(x.u||''):''}`)).join('\n');try{await navigator.clipboard.writeText(txt);toast('已复制 '+rows.length+' 样')}catch(err){toast('复制不了，直接截图这张表吧')}};
 $('#bkCopy').onclick=async()=>{const t=JSON.stringify(S);try{await navigator.clipboard.writeText(t);toast('已复制备份，去另一边粘贴吧')}catch(e){const ta=$('#bkText');ta.value=t;ta.focus();ta.select();toast('自动复制不了：备份已放进下面的框，全选复制即可')}};
 let sureLoad=false;$('#bkLoad').onclick=e=>{let o;try{o=JSON.parse($('#bkText').value)}catch(err){toast('这段文字不是备份，检查一下有没有复制完整');return}
   if(!o||!Array.isArray(o.recipes)){toast('这段文字不是备份');return}
